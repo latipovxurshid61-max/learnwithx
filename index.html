@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>LearnWithX Academy: English from A1 to C1</title>
 <meta name="description" content="English lessons from A1 to C1 with bilingual English and Uzbek support and CEFR Multilevel exam preparation.">
-<meta name="claude:search" content="Website of LearnWithX Academy, an English school for Uzbek speakers. Visitors browse six CEFR levels from A1 to C1, take a six-question level check, see the teacher-made materials and contact the teacher on Telegram or Instagram. Clean blue and yellow design, also known as an online language academy landing page.">
+<meta name="claude:search" content="Website of LearnWithX Academy, an English school for Uzbek speakers. Visitors browse six CEFR levels from A1 to C1, take a six-question level check, see courses and prices, see the teacher-made materials and contact the teacher on Telegram or Instagram. Clean blue and yellow design, also known as an online language academy landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -64,6 +64,21 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);f
 .opts button{text-align:left;background:none;border:2px solid var(--line);color:var(--ink);padding:.75rem 1rem;border-radius:.6rem;font:600 1rem "Public Sans",sans-serif;cursor:pointer}
 .opts button:hover{border-color:var(--brand)}
 .quiz .big{font:800 3.2rem "Bricolage Grotesque",sans-serif;color:var(--brand);margin:.2rem 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.5rem;display:flex;flex-direction:column}
+.card h3{font-size:1.4rem;margin-bottom:.4rem}
+.card p{margin:0;color:var(--muted)}
+.card ul{margin:1rem 0 1.2rem;padding-left:1.2rem;flex:1}
+.card li{margin:.3rem 0}
+.tag{display:inline-block;align-self:flex-start;background:var(--mark);color:var(--mark-ink);font-weight:600;font-size:.8rem;padding:.15rem .6rem;border-radius:1rem;margin-bottom:.7rem}
+.card.pick{border:2px solid var(--brand)}
+.price{font:800 2rem "Bricolage Grotesque",sans-serif;margin:.6rem 0 0}
+.price small{font:400 .9rem "Public Sans",sans-serif;color:var(--muted)}
+.note{color:var(--muted);font-size:.9rem;margin-top:1.2rem}
+details{border-top:1px solid var(--line);padding:1rem 0}
+details summary{font-weight:600;cursor:pointer}
+details p{margin:.6rem 0 0;color:var(--muted)}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
 @media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:1.5rem}.levels{grid-template-columns:1fr}.tabs{flex-direction:row;flex-wrap:wrap}.res{grid-template-columns:1fr}.soon ul{columns:1}nav a:not(:last-child){display:none}.ladder{height:12rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -72,7 +87,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);f
 <div class="wrap">
 <header class="top">
 <a class="logo" href="#top">LearnWith<span>X</span></a>
-<nav><a href="#levels">Levels</a><a href="#check">Level check</a><a href="#materials">Materials</a><a href="#platform">Platform</a><a href="#contact">Contact</a></nav>
+<nav><a href="#levels">Levels</a><a href="#check">Level check</a><a href="#courses">Courses</a><a href="#pricing">Pricing</a><a href="#materials">Materials</a><a href="#platform">Platform</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main id="top">
@@ -105,6 +120,35 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);f
 <div class="quiz" id="quiz" aria-live="polite"></div>
 </section>
 
+<section id="courses">
+<h2>Choose your course</h2>
+<p class="lead">Three paths, each built around the exam or goal you have.</p>
+<div class="cards">
+<div class="card"><h3>General English</h3><p>For daily life, work and travel.</p><ul><li>Levels A1 to B2</li><li>Speaking, grammar and vocabulary</li><li>Bilingual support in English and Uzbek</li></ul></div>
+<div class="card"><h3>CEFR Multilevel</h3><p>For the national certificate exam.</p><ul><li>Levels B1 to C1</li><li>Reading, Listening, Speaking and Writing</li><li>Exam strategies and mock tests</li></ul></div>
+<div class="card"><h3>IELTS</h3><p>For study and work abroad.</p><ul><li>Level B2 and above</li><li>Academic and General Training</li><li>Writing feedback and mock exams</li></ul></div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Live lessons</h2>
+<p class="lead">Study in a live group with the teacher. Prices are per month. Message the teacher to confirm your group and schedule.</p>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))">
+<div class="card"><h3>General English</h3><p>Group lessons</p><div class="price">300 000 <small>so'm / month</small></div><ul><li>Lessons for your level</li><li>Coursebook and grammar slides</li><li>Homework and Telegram support</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20I%20want%20to%20join%20General%20English." target="_blank" rel="noopener">Join this plan</a></div>
+<div class="card pick"><span class="tag">Most popular</span><h3>CEFR Multilevel</h3><p>Exam preparation group</p><div class="price">450 000 <small>so'm / month</small></div><ul><li>All four skills practised</li><li>Mock tests with checked answers</li><li>Reading, Listening and Speaking guides</li></ul><a class="btn main" href="https://t.me/khlx0?text=Hello!%20I%20want%20to%20join%20CEFR%20Multilevel." target="_blank" rel="noopener">Join this plan</a></div>
+<div class="card"><h3>IELTS</h3><p>Group lessons</p><div class="price">500 000 <small>so'm / month</small></div><ul><li>Speaking practice</li><li>Detailed Writing feedback</li><li>Full mock exams</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20I%20want%20to%20join%20IELTS." target="_blank" rel="noopener">Join this plan</a></div>
+<div class="card"><h3>Individual</h3><p>One-to-one lessons</p><div class="price">800 000 <small>so'm / month</small></div><ul><li>Your own schedule</li><li>Personal study plan</li><li>For General English, CEFR or IELTS</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20I%20want%20individual%20lessons." target="_blank" rel="noopener">Join this plan</a></div>
+</div>
+<h2 style="margin-top:3.5rem">Online platform</h2>
+<p class="lead">Learn at your own pace with recorded lessons, tests and materials. Coming soon: join the waiting list to get access first.</p>
+<div class="cards">
+<div class="card"><span class="tag">Coming soon</span><h3>General English</h3><div class="price">50 000 <small>so'm / month</small></div><ul><li>Lessons from A1 to B2</li><li>Practice tests and worksheets</li><li>Study at any time</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20Put%20me%20on%20the%20waiting%20list%20for%20the%20General%20English%20online%20platform." target="_blank" rel="noopener">Join waiting list</a></div>
+<div class="card"><span class="tag">Coming soon</span><h3>CEFR Multilevel</h3><div class="price">100 000 <small>so'm / month</small></div><ul><li>Reading and Listening strategies</li><li>Mock tests with checked answers</li><li>Speaking and Writing guides</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20Put%20me%20on%20the%20waiting%20list%20for%20the%20CEFR%20online%20platform." target="_blank" rel="noopener">Join waiting list</a></div>
+<div class="card"><span class="tag">Coming soon</span><h3>IELTS</h3><div class="price">150 000 <small>so'm / month</small></div><ul><li>All four IELTS skills</li><li>Full practice exams</li><li>Writing task models</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20Put%20me%20on%20the%20waiting%20list%20for%20the%20IELTS%20online%20platform." target="_blank" rel="noopener">Join waiting list</a></div>
+</div>
+<p class="note">Not sure which plan fits you? Take the level check above or message the teacher.</p>
+</section>
+
 <section id="materials">
 <h2>What you learn with</h2>
 <p class="lead">Every material is made by the teacher and built for the level you study at.</p>
@@ -114,6 +158,14 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);f
 <div><h3>CEFR exam preparation</h3><p>Reading and Listening strategies, listening maps, and a Speaking guide for the blog post task.</p></div>
 <div><h3>Tests and worksheets</h3><p>Grammar, vocabulary, reading and listening practice with checked answers.</p></div>
 </div>
+</section>
+
+<section id="faq">
+<h2>Questions</h2>
+<details><summary>How do I choose my level?</summary><p>Take the level check on this page. The teacher will confirm your level before you start.</p></details>
+<details><summary>How do I join a course?</summary><p>Press "Join this plan" or message @khlx0 on Telegram. The teacher will tell you the group, schedule and payment details.</p></details>
+<details><summary>Can I get explanations in Uzbek?</summary><p>Yes. Lessons and materials support both English and Uzbek, especially at lower levels.</p></details>
+<details><summary>Do I get study materials?</summary><p>Yes. Students get the coursebook, grammar slides, tests and exam guides that match their level.</p></details>
 </section>
 
 <section id="platform">
