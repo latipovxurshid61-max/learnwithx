@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LearnWithX Academy: Student platform</title>
+<meta name="description" content="LearnWithX student platform: lessons from A1 to C1, tests, progress tracking and achievements.">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1b1f2a;--mu:#667085;--pr:#2f5bea;--pr2:#e8eeff;--ok:#12a150;--bd:#e3e6ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10131a;--card:#181c26;--tx:#eef0f6;--mu:#98a2b3;--pr:#7c9bff;--pr2:#222a44;--ok:#3ddc84;--bd:#2a3040;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10131a;--card:#181c26;--tx:#eef0f6;--mu:#98a2b3;--pr:#7c9bff;--pr2:#222a44;--ok:#3ddc84;--bd:#2a3040;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--bd)}
+.logo{font-weight:800;font-size:18px}.logo b{color:var(--pr)}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+nav a{padding:6px 12px;border-radius:8px;color:var(--mu);text-decoration:none;font-size:14px}
+nav a.on{background:var(--pr2);color:var(--pr);font-weight:600}
+main{max-width:900px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+h1{font-size:24px;margin:4px 0 12px}h2{font-size:18px;margin:0 0 10px}
+.mu{color:var(--mu);font-size:14px}.big{font-size:30px;font-weight:800}
+.bar{height:10px;background:var(--pr2);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pr)}
+button,input,select{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+button{background:var(--pr);color:#fff;border:0;cursor:pointer;font-weight:600}
+button.ghost{background:var(--pr2);color:var(--pr)}
+input,select{width:100%;margin:4px 0 10px}
+.tag{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--pr2);color:var(--pr);font-size:12px;font-weight:600;margin-right:6px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:1px solid var(--bd)}
+.opt.good{border-color:var(--ok);background:var(--pr2)}.opt.bad{border-color:#d92d20}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--bd)}
+.row:first-of-type{border-top:0}
+.badge{display:inline-block;padding:6px 10px;border-radius:10px;background:var(--pr2);margin:0 6px 6px 0;font-size:14px}.off{opacity:.4}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:420px}td,th{padding:8px;border-bottom:1px solid var(--bd);text-align:left;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="logo">Learn<b>With</b>X Academy</div><a href="index.html" style="color:var(--mu);font-size:14px;text-decoration:none">&larr; Website</a><nav id="nav"></nav></header>
+<main id="app"></main>
+<script>
+var LEVELS=["A1","A2","B1","B1+","B2","C1"];
+var SKILLS=["Grammar","Vocabulary","Reading","Listening","Writing","Speaking"];
+var LESSONS={
+"A1":[["Grammar","To be: am, is, are"],["Vocabulary","Greetings and introductions"],["Reading","A short email"],["Listening","Numbers and prices"],["Writing","About me: 5 sentences"],["Speaking","Introduce yourself"]],
+"A2":[["Grammar","Past Simple: regular verbs"],["Vocabulary","Daily routines"],["Reading","A travel blog"],["Listening","At the station"],["Writing","A postcard"],["Speaking","Describe your weekend"]],
+"B1":[["Grammar","Present Perfect vs Past Simple"],["Vocabulary","Work and careers"],["Reading","A news article"],["Listening","A radio interview"],["Writing","An opinion paragraph"],["Speaking","Give advice"]],
+"B1+":[["Grammar","Conditionals 1 and 2"],["Vocabulary","Technology"],["Reading","A short story"],["Listening","A podcast clip"],["Writing","A formal email"],["Speaking","Compare two options"]],
+"B2":[["Grammar","Passive voice"],["Vocabulary","Environment"],["Reading","An opinion article"],["Listening","A lecture"],["Writing","An essay"],["Speaking","Debate a topic"]],
+"C1":[["Grammar","Inversion and emphasis"],["Vocabulary","Academic collocations"],["Reading","A research abstract"],["Listening","A seminar"],["Writing","A report"],["Speaking","Present an argument"]]};
+var QUIZ=[
+["She ___ a teacher.",["am","is","are"],1],
+["They ___ from Uzbekistan.",["is","am","are"],2],
+["I ___ coffee every morning.",["drinks","drink","drinking"],1],
+["Yesterday we ___ to the park.",["go","goes","went"],2],
+["He ___ TV right now.",["is watching","watches","watch"],0],
+["___ you like tea?",["Do","Does","Are"],0],
+["My brother ___ a car.",["have","has","is have"],1],
+["There ___ a cat under the table.",["is","are","am"],0],
+["This is ___ apple.",["a","an","some"],1],
+["What time ___ the lesson start?",["do","does","is"],1]];
+var QA2=[
+["I ___ football yesterday.",["play","played","playing"],1],
+["She ___ to school by bus every day.",["go","goes","going"],1],
+["There ___ two books on the table.",["is","are","be"],1],
+["This bag is ___ than that one.",["heavy","heavier","more heavy"],1],
+["We ___ dinner when he called.",["are having","had","were having"],2]];
+var BANKS={"A1":QUIZ,"A2":QA2};
+var CONTENT={"A1":[
+"<p>We use <b>to be</b> to say who or what someone is, where they are, and how they feel.</p><div class='wrap'><table><tr><th>Positive</th><th>Negative</th><th>Question</th></tr><tr><td>I am (I’m)</td><td>I am not (I’m not)</td><td>Am I?</td></tr><tr><td>You are (you’re)</td><td>You aren’t</td><td>Are you?</td></tr><tr><td>He / she / it is (he’s)</td><td>He isn’t</td><td>Is he?</td></tr><tr><td>We / you / they are</td><td>They aren’t</td><td>Are they?</td></tr></table></div><p><b>Examples:</b> I’m a student. She is from Samarkand. Are you ready? They aren’t at home.</p><p><b>Practice:</b> 1. My name ___ Ali. 2. We ___ teachers. 3. ___ he your brother? 4. I ___ not tired.</p><details><summary>Show answers</summary>1. is · 2. are · 3. Is · 4. am</details>",
+"<p><b>Meeting people</b></p><p>Hello! / Hi! · Good morning / afternoon / evening. · How are you? – I’m fine, thank you. And you? · My name is Sara. What’s your name? · Nice to meet you. · Where are you from? – I’m from Uzbekistan.</p><p><b>Saying goodbye:</b> Goodbye. · See you tomorrow. · Have a nice day!</p><p><b>Mini dialogue</b><br>A: Hi! I’m Dilnoza. What’s your name?<br>B: Hello, Dilnoza. I’m Aziz. Nice to meet you.<br>A: Nice to meet you too. Where are you from?<br>B: I’m from Bukhara.</p><button class='say ghost' data-t='Hi! I am Dilnoza. What is your name? Hello, Dilnoza. I am Aziz. Nice to meet you. Nice to meet you too. Where are you from? I am from Bukhara.'>🔊 Listen</button><p><b>Practice:</b> Write your own dialogue with a partner. Use all four questions above.</p>",
+"<p><b>Read the email.</b></p><blockquote>Hi Anna,<br>My name is Tom. I’m 12 years old and I live in London. I have a sister and a dog. My sister’s name is Kate. She is 9. I like football and pizza. What do you like?<br>Bye, Tom</blockquote><p><b>Questions:</b> 1. Where does Tom live? 2. How old is his sister? 3. What does Tom like? 4. True or false: Tom has a cat.</p><details><summary>Show answers</summary>1. In London. · 2. She is 9. · 3. Football and pizza. · 4. False (he has a dog).</details>",
+"<p>Listen and write the numbers. Press the button as many times as you need.</p><button class='say ghost' data-t='The book is twelve dollars. The bag is thirty five dollars. The ticket is fifteen dollars fifty. The phone number is nine, three, one, two, eight, four.'>🔊 Listen</button><p><b>Task:</b> Write the four prices or numbers you hear.</p><details><summary>Show answers</summary>12 dollars · 35 dollars · 15.50 dollars · 931284</details><p><b>Tip:</b> 13 (thirteen) and 30 (thirty) sound similar. Listen for the stress: thir<b>TEEN</b> and <b>THIR</b>ty.</p>",
+"<p><b>Task:</b> Write 5 sentences about yourself.</p><p><b>Model:</b> My name is Madina. I am 17 years old. I am from Tashkent. I am a student. I like music and English.</p><p><b>Checklist:</b> capital letters · full stops · “I am” or “My name is” · one hobby.</p><p>Write in your notebook, then check your text against the checklist.</p>",
+"<p><b>Task:</b> Introduce yourself in 30 seconds.</p><p><b>Say:</b> Hello! My name is… I’m… years old. I’m from… I’m a student. I like…</p><p><b>Practice steps:</b> 1. Read the lines aloud three times. 2. Record yourself on your phone. 3. Listen and check: is your voice clear? Did you say all five parts?</p><button class='say ghost' data-t='Hello! My name is Aziz. I am eighteen years old. I am from Bukhara. I am a student. I like football.'>🔊 Listen to a model</button>"]};
+var mem={users:{},cur:null};
+function load(){try{var r=localStorage.getItem("lwx");if(r)mem=JSON.parse(r)}catch(e){}}
+function save(){try{localStorage.setItem("lwx",JSON.stringify(mem))}catch(e){}}
+function me(){return mem.cur?mem.users[mem.cur]:null}
+function $(h){var d=document.createElement("div");d.innerHTML=h;return d}
+var app=document.getElementById("app"),nav=document.getElementById("nav");
+function today(){return new Date().toISOString().slice(0,10)}
+function touchStreak(u){var t=today();if(u.last===t)return;var y=new Date(Date.now()-864e5).toISOString().slice(0,10);u.streak=(u.last===y)?u.streak+1:1;u.last=t}
+function render(){
+ var u=me(),h=(location.hash||"#home").slice(1);
+ var tabs=u?[["home","Dashboard"],["lessons","Lessons"],["test","Test"],["teacher","Teacher"],["out","Log out"]]:[["home","Sign in"]];
+ nav.innerHTML=tabs.map(function(t){return '<a href="#'+t[0]+'" class="'+(h===t[0]?"on":"")+'">'+t[1]+'</a>'}).join("");
+ if(h==="out"){mem.cur=null;save();location.hash="#home";return}
+ if(!u){return auth()}
+ if(h==="lessons")return lessons(u);
+ if(h.indexOf("lesson/")===0)return lesson(u,+h.slice(7));
+ if(h==="test")return test(u);
+ if(h==="teacher")return teacher();
+ dash(u)}
+function auth(){
+ app.innerHTML='<div class="card" style="max-width:420px;margin:30px auto"><h1>Welcome</h1><p class="mu">Create your student profile. Progress is saved on this device.</p><label>Full name<input id="n" autocomplete="name"></label><label>Email<input id="e" type="email" autocomplete="email"></label><label>Starting level<select id="l">'+LEVELS.map(function(x){return '<option>'+x+'</option>'}).join("")+'</select></label><button id="go" style="width:100%">Start learning</button></div>';
+ document.getElementById("go").onclick=function(){
+  var n=document.getElementById("n").value.trim(),e=document.getElementById("e").value.trim().toLowerCase();
+  if(!n||e.indexOf("@")<1){alert("Please enter your name and a valid email.");return}
+  if(!mem.users[e])mem.users[e]={name:n,email:e,level:document.getElementById("l").value,done:[],streak:0,last:"",scores:[]};
+  mem.cur=e;touchStreak(mem.users[e]);save();location.hash="#home";render()}}
+function pct(u){var tot=LESSONS[u.level].length;var d=u.done.filter(function(k){return k.indexOf(u.level+"|")===0}).length;return Math.round(d/tot*100)}
+function badges(u){var best=u.scores.length?Math.max.apply(null,u.scores):0;
+ return [["First lesson",u.done.length>=1],["5 lessons",u.done.length>=5],["3-day streak",u.streak>=3],["Perfect test",best===100],["Level complete",pct(u)===100]]}
+function dash(u){
+ var next=LESSONS[u.level].filter(function(l){return u.done.indexOf(u.level+"|"+l[1])<0}).slice(0,3);
+ app.innerHTML='<h1>Hello, '+esc(u.name.split(" ")[0])+'</h1><div class="grid"><div class="card"><div class="mu">CEFR level</div><div class="big">'+u.level+'</div></div><div class="card"><div class="mu">Progress at '+u.level+'</div><div class="big">'+pct(u)+'%</div><div class="bar"><i style="width:'+pct(u)+'%"></i></div></div><div class="card"><div class="mu">Learning streak</div><div class="big">'+u.streak+' day'+(u.streak===1?"":"s")+'</div></div><div class="card"><div class="mu">Lessons completed</div><div class="big">'+u.done.length+'</div></div></div><div class="card"><h2>Upcoming lessons</h2>'+(next.length?next.map(function(l){return '<div class="row"><span><span class="tag">'+l[0]+'</span>'+l[1]+'</span><a href="#lessons">Open</a></div>'}).join(""):'<p class="mu">Level complete. Move up a level in Lessons.</p>')+'</div><div class="card"><h2>Achievements</h2>'+badges(u).map(function(b){return '<span class="badge '+(b[1]?"":"off")+'">'+(b[1]?"🏅 ":"🔒 ")+b[0]+'</span>'}).join("")+'</div>'}
+function lessons(u){
+ var L=LESSONS[u.level];
+ app.innerHTML='<h1>Lessons</h1><div class="card"><label>Level<select id="lv">'+LEVELS.map(function(x){return '<option'+(x===u.level?" selected":"")+'>'+x+'</option>'}).join("")+'</select></label>'+L.map(function(l,i){var k=u.level+"|"+l[1],d=u.done.indexOf(k)>=0;return '<div class="row"><span><span class="tag">'+l[0]+'</span><a href="#lesson/'+i+'">'+l[1]+'</a></span><button class="'+(d?"ghost":"")+'" data-k="'+k+'">'+(d?"Done ✓":"Mark complete")+'</button></div>'}).join("")+'</div>';
+ document.getElementById("lv").onchange=function(e){u.level=e.target.value;save();lessons(u)};
+ app.querySelectorAll("button[data-k]").forEach(function(b){b.onclick=function(){var k=b.getAttribute("data-k"),i=u.done.indexOf(k);if(i<0){u.done.push(k);touchStreak(u)}else u.done.splice(i,1);save();lessons(u)}})}
+function test(u){
+ var QUIZ=BANKS[u.level];
+ if(!QUIZ){app.innerHTML='<div class="card"><h1>Test</h1><p class="mu">The '+u.level+' test is being prepared. Tests are ready for A1 and A2. You can change your level in Lessons.</p></div>';return}
+ var i=0,s=0;
+ function q(){
+  if(i>=QUIZ.length){u.scores.push(Math.round(s/QUIZ.length*100));touchStreak(u);save();app.innerHTML='<div class="card"><h1>Score: '+s+' / '+QUIZ.length+'</h1><p class="mu">'+(s===QUIZ.length?"Perfect! Badge unlocked.":"Good effort. Try again to improve.")+'</p><button id="r">Retake</button> <button class="ghost" onclick="location.hash=\'#home\'">Dashboard</button></div>';document.getElementById("r").onclick=function(){i=0;s=0;q()};return}
+  var c=QUIZ[i];
+  app.innerHTML='<div class="card"><span class="tag">'+u.level+' Grammar</span><span class="mu">Question '+(i+1)+' of '+QUIZ.length+'</span><h2 style="margin-top:10px">'+c[0]+'</h2>'+c[1].map(function(o,j){return '<button class="opt" data-j="'+j+'">'+o+'</button>'}).join("")+'</div>';
+  app.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){
+   var j=+b.getAttribute("data-j");if(j===c[2])s++;
+   app.querySelectorAll(".opt").forEach(function(x){x.disabled=true;var k=+x.getAttribute("data-j");if(k===c[2])x.classList.add("good");else if(k===j)x.classList.add("bad")});
+   setTimeout(function(){i++;q()},900)}})}
+ q()}
+function lesson(u,i){
+ var L=LESSONS[u.level][i];if(!L){location.hash="#lessons";return}
+ var c=(CONTENT[u.level]||[])[i]||"<p class='mu'>Full content for this lesson is being prepared.</p>";
+ var k=u.level+"|"+L[1],d=u.done.indexOf(k)>=0;
+ app.innerHTML='<p><a href="#lessons">← Lessons</a></p><div class="card"><span class="tag">'+u.level+'</span><span class="tag">'+L[0]+'</span><h1>'+L[1]+'</h1>'+c+'<p><button id="dn" class="'+(d?"ghost":"")+'">'+(d?"Done ✓":"Mark complete")+'</button></p></div>';
+ document.getElementById("dn").onclick=function(){var x=u.done.indexOf(k);if(x<0){u.done.push(k);touchStreak(u)}else u.done.splice(x,1);save();lesson(u,i)};
+ app.querySelectorAll(".say").forEach(function(b){b.onclick=function(){try{speechSynthesis.cancel();var s=new SpeechSynthesisUtterance(b.getAttribute("data-t"));s.lang="en-US";s.rate=.85;speechSynthesis.speak(s)}catch(e){alert("Audio is not supported on this device.")}}})}
+function teacher(){
+ var rows=Object.keys(mem.users).map(function(k){var u=mem.users[k];return '<tr><td>'+esc(u.name)+'</td><td>'+u.level+'</td><td>'+pct(u)+'%</td><td>'+u.streak+'</td><td>'+(u.scores.length?u.scores[u.scores.length-1]+"%":"-")+'</td></tr>'}).join("");
+ app.innerHTML='<h1>Teacher dashboard</h1><div class="card"><h2>Students on this device</h2><div class="wrap"><table><tr><th>Name</th><th>Level</th><th>Progress</th><th>Streak</th><th>Last test</th></tr>'+rows+'</table></div><p class="mu">Homework, attendance and payments come next, once the shared database is connected.</p></div>'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+load();window.addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>
