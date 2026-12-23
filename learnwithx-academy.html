@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LearnWithX Academy: English from A1 to C1</title>
+<meta name="description" content="English lessons from A1 to C1 with bilingual English and Uzbek support and CEFR Multilevel exam preparation.">
+<meta name="claude:search" content="Website of LearnWithX Academy, an English school for Uzbek speakers. Visitors browse six CEFR levels from A1 to C1, take a 30-question placement test, see courses and prices, see the teacher-made materials and contact the teacher on Telegram or Instagram. Clean blue and yellow design, also known as an online language academy landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fb;--surface:#ffffff;--ink:#10243b;--muted:#51627a;--line:#d5deeb;--brand:#1f4fe0;--brand-ink:#ffffff;--mark:#ffc933;--mark-ink:#10243b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a2b;--surface:#14263d;--ink:#eaf0fa;--muted:#9fb1c9;--line:#27405f;--brand:#6c93ff;--brand-ink:#0d1a2b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1a2b;--surface:#14263d;--ink:#eaf0fa;--muted:#9fb1c9;--line:#27405f;--brand:#6c93ff;--brand-ink:#0d1a2b;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Public Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.25rem;text-decoration:none}
+.logo span{background:var(--mark);color:var(--mark-ink);padding:0 .3em;border-radius:.25em;margin-left:.1em}
+nav a{margin-left:1.2rem;text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:end;padding:3rem 0 4rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800}
+.hero p{max-width:34rem;color:var(--muted);font-size:1.15rem;margin:1.2rem 0 1.8rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.8rem 1.3rem;border-radius:.6rem;font-weight:600;text-decoration:none;border:2px solid var(--brand)}
+.btn.main{background:var(--brand);color:var(--brand-ink)}
+.btn.alt{color:var(--brand)}
+.ladder{display:flex;align-items:flex-end;gap:.4rem;height:17rem}
+.ladder button{flex:1;border:0;border-radius:.5rem .5rem 0 0;background:var(--brand);color:var(--brand-ink);font:800 1.2rem "Bricolage Grotesque",sans-serif;cursor:pointer;display:flex;align-items:flex-start;justify-content:center;padding-top:.7rem;transition:background .2s,transform .2s}
+.ladder button:nth-child(1){height:25%}.ladder button:nth-child(2){height:38%}.ladder button:nth-child(3){height:52%}.ladder button:nth-child(4){height:66%}.ladder button:nth-child(5){height:82%}.ladder button:nth-child(6){height:100%}
+.ladder button:hover,.ladder button[aria-pressed="true"]{background:var(--mark);color:var(--mark-ink);transform:translateY(-4px)}
+.ladder-note{color:var(--muted);font-size:.9rem;margin-top:.6rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:.6rem}
+.lead{color:var(--muted);max-width:38rem;margin:0 0 2rem}
+.levels{display:grid;grid-template-columns:12rem 1fr;gap:2rem}
+.tabs{display:flex;flex-direction:column;gap:.4rem}
+.tabs button{text-align:left;background:none;border:2px solid var(--line);color:var(--ink);padding:.6rem .9rem;border-radius:.5rem;font:600 1rem "Public Sans",sans-serif;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.6rem}
+.panel h3{font-size:1.7rem;margin-bottom:.5rem}
+.panel ul{margin:1rem 0 0;padding-left:1.2rem}
+.panel li{margin:.35rem 0}
+.res{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem}
+.res div{padding:1.1rem 0;border-top:1px solid var(--line)}
+.res h3{font-size:1.25rem;margin-bottom:.3rem}
+.res p{margin:0;color:var(--muted)}
+.soon{background:var(--surface);border:1px dashed var(--brand);border-radius:.9rem;padding:1.6rem}
+.soon ul{margin:.8rem 0 0;padding-left:1.2rem;columns:2}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+.quiz{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.6rem;max-width:40rem}
+.quiz .meta{color:var(--muted);font-size:.9rem;font-weight:600;margin:0 0 .5rem}
+.bar{height:.4rem;background:var(--line);border-radius:1rem;margin-bottom:1.2rem;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .25s}
+.quiz h3{font-size:1.5rem;margin-bottom:1rem}
+.opts{display:grid;gap:.6rem}
+.opts button{text-align:left;background:none;border:2px solid var(--line);color:var(--ink);padding:.75rem 1rem;border-radius:.6rem;font:600 1rem "Public Sans",sans-serif;cursor:pointer}
+.opts button:hover{border-color:var(--brand)}
+.quiz .big{font:800 3.2rem "Bricolage Grotesque",sans-serif;color:var(--brand);margin:.2rem 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.9rem;padding:1.5rem;display:flex;flex-direction:column}
+.card h3{font-size:1.4rem;margin-bottom:.4rem}
+.card p{margin:0;color:var(--muted)}
+.card ul{margin:1rem 0 1.2rem;padding-left:1.2rem;flex:1}
+.card li{margin:.3rem 0}
+.tag{display:inline-block;align-self:flex-start;background:var(--mark);color:var(--mark-ink);font-weight:600;font-size:.8rem;padding:.15rem .6rem;border-radius:1rem;margin-bottom:.7rem}
+.card.pick{border:2px solid var(--brand)}
+.price{font:800 2rem "Bricolage Grotesque",sans-serif;margin:.6rem 0 0}
+.price small{font:400 .9rem "Public Sans",sans-serif;color:var(--muted)}
+.note{color:var(--muted);font-size:.9rem;margin-top:1.2rem}
+details{border-top:1px solid var(--line);padding:1rem 0}
+details summary{font-weight:600;cursor:pointer}
+details p{margin:.6rem 0 0;color:var(--muted)}
+.lang{margin-left:1.2rem;background:none;border:2px solid var(--line);color:var(--ink);border-radius:.5rem;padding:.3rem .7rem;font:600 .9rem "Public Sans",sans-serif;cursor:pointer}
+@media (max-width:760px){.cards{grid-template-columns:1fr}.lang{margin-left:0}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:1.5rem}.levels{grid-template-columns:1fr}.tabs{flex-direction:row;flex-wrap:wrap}.res{grid-template-columns:1fr}.soon ul{columns:1}nav a:not(:last-child){display:none}.ladder{height:12rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="logo" href="#top">LearnWith<span>X</span></a>
+<nav><a href="#levels">Levels</a><a href="#check">Level check</a><a href="#courses">Courses</a><a href="#pricing">Pricing</a><a href="#materials">Materials</a><a href="#books">Books</a><a href="#platform">Platform</a><a href="#contact">Contact</a><button class="lang" id="lang" type="button">O'zbekcha</button></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+<div>
+<h1>English that moves up one level at a time.</h1>
+<p>LearnWithX Academy teaches English from A1 to C1 with clear lessons, bilingual support in English and Uzbek, and exam preparation for CEFR Multilevel.</p>
+<div class="btns"><a class="btn main" href="#check">Take the level check</a><a class="btn alt" href="#contact">Message the teacher</a></div>
+</div>
+<div>
+<div class="ladder" role="group" aria-label="Choose a CEFR level">
+<button data-l="A1" aria-pressed="false">A1</button><button data-l="A2" aria-pressed="false">A2</button><button data-l="B1" aria-pressed="false">B1</button><button data-l="B1+" aria-pressed="false">B1+</button><button data-l="B2" aria-pressed="false">B2</button><button data-l="C1" aria-pressed="false">C1</button>
+</div>
+<p class="ladder-note">Tap a step to see what you can do at that level.</p>
+</div>
+</div>
+
+<section id="levels">
+<h2>Six levels, one clear path</h2>
+<p class="lead">Pick the level that sounds like you today. You can always move up.</p>
+<div class="levels">
+<div class="tabs" role="tablist" aria-label="CEFR levels" id="tabs"></div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="check">
+<h2>Find your level</h2>
+<p class="lead">Placement test: grammar and vocabulary questions from A1 to C1. It stops when the questions become too hard for you. It takes 5 to 10 minutes. Please do not use a dictionary.</p>
+<div class="quiz" id="quiz" aria-live="polite"></div>
+<p class="note">Want a free lesson first? Download a sample from the teacher.</p>
+<div class="btns"><a class="btn main" href="free-lesson.pdf" target="_blank" rel="noopener">Free sample lesson (PDF)</a></div>
+</section>
+
+<section id="courses">
+<h2>Choose your course</h2>
+<p class="lead">Three paths, each built around the exam or goal you have.</p>
+<div class="cards">
+<div class="card"><h3>General English</h3><p>For daily life, work and travel.</p><ul><li>Levels A1 to B2</li><li>Speaking, grammar and vocabulary</li><li>Bilingual support in English and Uzbek</li></ul></div>
+<div class="card"><h3>CEFR Multilevel</h3><p>For the national certificate exam.</p><ul><li>Levels B1 to C1</li><li>Reading, Listening, Speaking and Writing</li><li>Exam strategies and mock tests</li></ul></div>
+<div class="card"><h3>IELTS</h3><p>For study and work abroad.</p><ul><li>Level B2 and above</li><li>Academic and General Training</li><li>Writing feedback and mock exams</li></ul></div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Live lessons</h2>
+<p class="lead">Study in a live group with the teacher. Prices are per month. Message the teacher to confirm your group and schedule.</p>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))">
+<div class="card"><h3>General English</h3><p>Group lessons</p><div class="price">300 000 <small>so'm / month</small></div><ul><li>Lessons for your level</li><li>Coursebook and grammar slides</li><li>Homework and Telegram support</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20I%20want%20to%20join%20General%20English." target="_blank" rel="noopener">Join this plan</a></div>
+<div class="card pick"><span class="tag">Most popular</span><h3>CEFR Multilevel</h3><p>Exam preparation group</p><div class="price">450 000 <small>so'm / month</small></div><ul><li>All four skills practised</li><li>Mock tests with checked answers</li><li>Reading, Listening and Speaking guides</li></ul><a class="btn main" href="https://t.me/khlx0?text=Hello!%20I%20want%20to%20join%20CEFR%20Multilevel." target="_blank" rel="noopener">Join this plan</a></div>
+<div class="card"><h3>IELTS</h3><p>Group lessons</p><div class="price">500 000 <small>so'm / month</small></div><ul><li>Speaking practice</li><li>Detailed Writing feedback</li><li>Full mock exams</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20I%20want%20to%20join%20IELTS." target="_blank" rel="noopener">Join this plan</a></div>
+<div class="card"><h3>Individual</h3><p>One-to-one lessons</p><div class="price">800 000 <small>so'm / month</small></div><ul><li>Your own schedule</li><li>Personal study plan</li><li>For General English, CEFR or IELTS</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20I%20want%20individual%20lessons." target="_blank" rel="noopener">Join this plan</a></div>
+</div>
+<h2 style="margin-top:3.5rem">Online platform</h2>
+<p class="lead">Learn at your own pace with recorded lessons, tests and materials. Coming soon: join the waiting list to get access first.</p>
+<div class="cards">
+<div class="card"><span class="tag">Coming soon</span><h3>General English</h3><div class="price">50 000 <small>so'm / month</small></div><ul><li>Lessons from A1 to B2</li><li>Practice tests and worksheets</li><li>Study at any time</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20Put%20me%20on%20the%20waiting%20list%20for%20the%20General%20English%20online%20platform." target="_blank" rel="noopener">Join waiting list</a></div>
+<div class="card"><span class="tag">Coming soon</span><h3>CEFR Multilevel</h3><div class="price">100 000 <small>so'm / month</small></div><ul><li>Reading and Listening strategies</li><li>Mock tests with checked answers</li><li>Speaking and Writing guides</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20Put%20me%20on%20the%20waiting%20list%20for%20the%20CEFR%20online%20platform." target="_blank" rel="noopener">Join waiting list</a></div>
+<div class="card"><span class="tag">Coming soon</span><h3>IELTS</h3><div class="price">150 000 <small>so'm / month</small></div><ul><li>All four IELTS skills</li><li>Full practice exams</li><li>Writing task models</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20Put%20me%20on%20the%20waiting%20list%20for%20the%20IELTS%20online%20platform." target="_blank" rel="noopener">Join waiting list</a></div>
+</div>
+<p class="note">Not sure which plan fits you? Take the level check above or message the teacher.</p>
+</section>
+
+<section id="materials">
+<h2>What you learn with</h2>
+<p class="lead">Every material is made by the teacher and built for the level you study at.</p>
+<div class="res">
+<div><h3>A1 coursebook</h3><p>The 40 Unit Ultimate Expanded Edition: 40 units in English and Uzbek, with an audio pack.</p></div>
+<div><h3>Grammar presentations</h3><p>Slides based on English Grammar in Use, one topic at a time, with examples and practice.</p></div>
+<div><h3>CEFR exam preparation</h3><p>Reading and Listening strategies, listening maps, and a Speaking guide for the blog post task.</p></div>
+<div><h3>Tests and worksheets</h3><p>Grammar, vocabulary, reading and listening practice with checked answers.</p></div>
+</div>
+</section>
+
+<section id="books">
+<h2>Books</h2>
+<p class="lead">A coursebook series for every CEFR level, written for Uzbek learners with explanations in English and Uzbek.</p>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))">
+<div class="card pick"><span class="tag">First book</span><h3>A1 Beginner</h3><p>40 Unit Ultimate Expanded Edition</p><div class="price">30 000 <small>so'm / book</small></div><ul><li>40 units with English and Uzbek explanations</li><li>Grammar, vocabulary, reading, listening, writing and speaking</li><li>Exercises with answer keys</li><li>Audio pack in MP3 with natural voices</li><li>Print-ready PDF</li></ul><a class="btn main" href="https://t.me/khlx0?text=Hello!%20I%20want%20to%20know%20about%20the%20A1%20coursebook." target="_blank" rel="noopener">Ask about this book</a></div>
+<div class="card"><span class="tag">In preparation</span><h3>A2 to C1</h3><p>The same method at every level</p><div class="price">30 000 – 100 000 <small>so'm / book</small></div><ul><li>A2, B1, B1+, B2 and C1 coursebooks</li><li>Bilingual explanations and answer keys</li><li>Printable PDFs and audio</li></ul><a class="btn alt" href="https://t.me/khlx0?text=Hello!%20Put%20me%20on%20the%20waiting%20list%20for%20the%20next%20coursebooks." target="_blank" rel="noopener">Join the book waiting list</a></div>
+</div>
+</section>
+
+<section id="faq">
+<h2>Questions</h2>
+<details><summary>How do I choose my level?</summary><p>Take the level check on this page. The teacher will confirm your level before you start.</p></details>
+<details><summary>How do I join a course?</summary><p>Press "Join this plan" or message @khlx0 on Telegram. The teacher will tell you the group, schedule and payment details.</p></details>
+<details><summary>Can I get explanations in Uzbek?</summary><p>Yes. Lessons and materials support both English and Uzbek, especially at lower levels.</p></details>
+<details><summary>Do I get study materials?</summary><p>Yes. Students get the coursebook, grammar slides, tests and exam guides that match their level.</p></details>
+</section>
+
+<section id="platform">
+<h2>Student platform</h2>
+<div class="soon">
+<p class="lead" style="margin-bottom:0">The student platform is open in beta. You can already do these things. Homework from your teacher comes next:</p>
+<ul><li>Register and keep a personal profile</li><li>See your CEFR level and progress</li><li>Track completed lessons and streaks</li><li>Earn badges and see upcoming lessons</li><li>Take interactive tests</li><li>Get homework from your teacher</li></ul>
+<div class="btns" style="margin-top:1.2rem"><a class="btn main" href="platform.html">Open student platform (beta)</a></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Start learning</h2>
+<p class="lead">Message the teacher to find your level and get your first materials.</p>
+<div class="btns"><a class="btn main" href="https://t.me/khlx0" target="_blank" rel="noopener">Telegram @khlx0</a><a class="btn alt" href="https://instagram.com/latipov_lx" target="_blank" rel="noopener">Instagram @latipov_lx</a><a class="btn alt" href="tel:+998886360036">+998 88 636 00 36</a></div>
+</section>
+</main>
+
+<footer>© LearnWithX Academy. Taught by Xurshid Latipov, Qarshi.</footer>
+</div>
+
+<script>
+var D={
+"A1":["Beginner","Introduce yourself and ask simple questions.",["Use everyday words and basic phrases","Talk about family, home and daily routine","Understand slow, clear speech"]],
+"A2":["Elementary","Handle simple, routine situations.",["Describe your surroundings and past events","Shop, order food and ask for directions","Write short, simple messages"]],
+"B1":["Intermediate","Deal with most situations while travelling or at work.",["Explain plans, hopes and opinions","Follow the main points of clear speech","Write connected texts on familiar topics"]],
+"B1+":["Upper intermediate","Bridge the gap to confident, independent use.",["Speak longer with fewer pauses","Read articles and understand the argument","Write emails and short essays with structure"]],
+"B2":["Advanced","Interact fluently with native speakers.",["Understand complex texts and lectures","Argue a point of view with reasons","Write clear, detailed texts"]],
+"C1":["Proficient","Use English flexibly for study and work.",["Understand long, demanding texts","Express ideas fluently and precisely","Write well-organised, detailed texts"]]
+};
+var tabs=document.getElementById("tabs"),panel=document.getElementById("panel"),steps=document.querySelectorAll(".ladder button");
+function show(l){
+ var d=(window.LANG==="uz"?DU:D)[l];cur=l;
+ panel.innerHTML="<h3>"+l+": "+d[0]+"</h3><p>"+d[1]+"</p><ul>"+d[2].map(function(x){return "<li>"+x+"</li>"}).join("")+"</ul>";
+ tabs.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.l===l)});
+ steps.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
+}
+Object.keys(D).forEach(function(l){
+ var b=document.createElement("button");b.textContent=l+" "+D[l][0];b.dataset.l=l;b.setAttribute("role","tab");
+ b.addEventListener("click",function(){show(l)});tabs.appendChild(b);
+});
+steps.forEach(function(b){b.addEventListener("click",function(){show(b.dataset.l);document.getElementById("levels").scrollIntoView()})});
+show("A1");
+var PT=[
+["A1","G","She ___ a teacher.",["am","is","are"],1],
+["A1","G","I ___ coffee every day.",["drink","drinks","drinking"],0],
+["A1","V","Which word is a fruit?",["table","apple","window"],1],
+["A1","G","There ___ two books on the desk.",["is","are","am"],1],
+["A1","V","Mother and father are members of a ___.",["family","school","city"],0],
+["A2","G","Yesterday we ___ to the park.",["go","goes","went"],2],
+["A2","G","This bag is ___ than that one.",["cheap","cheaper","more cheap"],1],
+["A2","V","You buy bread at a ___.",["bakery","pharmacy","library"],0],
+["A2","G","How ___ water do you drink every day?",["many","much","long"],1],
+["A2","V","The opposite of early is ___.",["late","slow","small"],0],
+["B1","G","I ___ in this city for ten years.",["live","lived","have lived"],2],
+["B1","G","If it rains tomorrow, we ___ at home.",["stay","will stay","would stay"],1],
+["B1","V","A person you work with is your ___.",["colleague","neighbour","guest"],0],
+["B1","G","You ___ see a doctor if you feel ill.",["should","would","did"],0],
+["B1","V","To borrow means to ___.",["take something and give it back later","give something as a gift","buy something cheap"],0],
+["B1+","G","If I ___ more money, I would buy a car.",["have","had","will have"],1],
+["B1+","G","This house ___ in 1990.",["built","was built","is built"],1],
+["B1+","V","A reliable person is someone you can ___.",["trust","avoid","forget"],0],
+["B1+","G","He said he ___ tired.",["is","was","were"],1],
+["B1+","V","To postpone a meeting means to ___ it.",["move it to a later time","cancel it forever","start it early"],0],
+["B2","G","I wish I ___ speak French.",["can","could","will"],1],
+["B2","G","If I had left earlier, I ___ the train.",["would catch","would have caught","caught"],1],
+["B2","V","Reduce is closest in meaning to ___.",["make smaller","make louder","make safer"],0],
+["B2","G","She is not used to ___ up early.",["get","getting","got"],1],
+["B2","V","A synonym of enormous is ___.",["tiny","huge","ordinary"],1],
+["C1","G","Hardly ___ the room when the phone rang.",["I entered","had I entered","I had entered"],1],
+["C1","G","She insisted that he ___ the truth.",["tells","tell","told"],1],
+["C1","V","Ubiquitous means ___.",["found everywhere","very rare","extremely old"],0],
+["C1","G","No sooner had we left ___ it started to rain.",["when","than","then"],1],
+["C1","V","Which word means to make something worse?",["alleviate","exacerbate","mitigate"],1]];
+var LVS=["A1","A2","B1","B1+","B2","C1"],pi=0,ptG=[0,0],ptV=[0,0],blk=[0,0,0,0,0,0],done=false,quiz=document.getElementById("quiz");
+var REC={"A1":["General English (A1 group or individual)","General English (A1 guruh yoki individual)"],"A2":["General English (A2 group or individual)","General English (A2 guruh yoki individual)"],"B1":["General English or CEFR Multilevel","General English yoki CEFR Multilevel"],"B1+":["CEFR Multilevel","CEFR Multilevel"],"B2":["CEFR Multilevel or IELTS","CEFR Multilevel yoki IELTS"],"C1":["CEFR Multilevel or IELTS (advanced group or individual)","CEFR Multilevel yoki IELTS (ilg'or guruh yoki individual)"]};
+function ptReset(){pi=0;ptG=[0,0];ptV=[0,0];blk=[0,0,0,0,0,0];done=false}
+function ask(){
+ if(done)return result();
+ var c=PT[pi],typ=c[1]==="G"?(uz()?"Grammatika":"Grammar"):(uz()?"Lug'at":"Vocabulary");
+ quiz.innerHTML='<p class="meta">'+(uz()?"Savol ":"Question ")+(pi+1)+(uz()?" / ":" of ")+PT.length+' | '+typ+' | '+c[0]+'</p><div class="bar"><i style="width:'+(pi/PT.length*100)+'%"></i></div><h3>'+c[2]+'</h3><div class="opts">'+c[3].map(function(o,i){return '<button data-i="'+i+'">'+o+'</button>'}).join("")+'<button data-i="-1" style="color:var(--muted)">'+(uz()?"Bilmayman":"I don't know")+'</button></div>';
+ quiz.querySelectorAll(".opts button").forEach(function(b){b.onclick=function(){answer(+b.dataset.i)}})}
+function answer(j){
+ var c=PT[pi],L=LVS.indexOf(c[0]),g=c[1]==="G"?ptG:ptV;
+ if(j===c[4]){blk[L]++;g[0]++}
+ g[1]++;pi++;
+ if(pi%5===0&&blk[L]<3)done=true;
+ if(pi>=PT.length)done=true;
+ ask()}
+function result(){
+ var last=-1;for(var L=0;L<6;L++){if(blk[L]>=3)last=L;else break}
+ var lv=last<0?"A1":LVS[last],close=last<5&&last>=0&&blk[last+1]===2,low=last<0;
+ show(lv);
+ var by=[];for(var k=0;k<6;k++){if(k*5<pi)by.push(LVS[k]+": "+blk[k]+"/"+Math.min(5,pi-k*5))}
+ var msg=uz()?"Salom! Daraja testi natijam: "+lv+" (grammatika "+ptG[0]+"/"+ptG[1]+", lug'at "+ptV[0]+"/"+ptV[1]+"). O'qishni boshlamoqchiman.":"Hello! My placement test result is "+lv+" (grammar "+ptG[0]+"/"+ptG[1]+", vocabulary "+ptV[0]+"/"+ptV[1]+"). I want to start learning.";
+ quiz.innerHTML='<p class="meta">'+(uz()?"Taxminiy darajangiz":"Your estimated level")+'</p><div class="big">'+lv+'</div><p>'+
+  (low?(uz()?"Natija A1 ning boshlanishida. A1 dan boshlashni tavsiya qilamiz.":"Your result is at the very start of A1. We recommend starting with A1."):(close?(uz()?"Siz "+lv+" darajadasiz va "+LVS[last+1]+" ga yaqinsiz.":"You are at "+lv+" and close to "+LVS[last+1]+"."):(uz()?"Siz "+lv+" darajadasiz.":"You are at "+lv+".")))+'</p>'+
+  '<p>'+(uz()?"Grammatika: ":"Grammar: ")+ptG[0]+"/"+ptG[1]+' | '+(uz()?"Lug'at: ":"Vocabulary: ")+ptV[0]+"/"+ptV[1]+'</p><p class="meta">'+(uz()?"Darajalar bo'yicha: ":"By level: ")+by.join(" | ")+'</p>'+
+  '<p><b>'+(uz()?"Tavsiya: ":"Recommended: ")+'</b>'+REC[lv][uz()?1:0]+'</p><p class="meta">'+(uz()?"Bu taxminiy natija. O'qituvchi qisqa suhbatda darajangizni tasdiqlaydi. Speaking va writing bu testda tekshirilmaydi.":"This is an estimate. The teacher will confirm your level in a short talk. Speaking and writing are not tested here.")+'</p>'+
+  '<div class="btns"><a class="btn main" href="https://t.me/khlx0?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">'+(uz()?"Natijani Telegramga yuborish":"Send result on Telegram")+'</a><a class="btn alt" href="free-lesson.pdf" target="_blank" rel="noopener">'+(uz()?"Bepul dars (PDF)":"Free lesson (PDF)")+'</a><button class="btn alt" id="again" style="background:none;cursor:pointer;font:600 1rem Public Sans,sans-serif">'+(uz()?"Qayta topshirish":"Retake")+'</button></div>';
+ document.getElementById("again").onclick=function(){ptReset();ask()}}
+ask();
+var cur="A1";
+var T={"Levels":"Darajalar","The student platform is open in beta. You can already do these things. Homework from your teacher comes next:":"O'quvchi platformasi beta versiyada ochiq. Siz hozirdanoq quyidagilarni qila olasiz. O'qituvchidan uyga vazifa keyingi bosqichda:","Open student platform (beta)":"O'quvchi platformasini ochish (beta)","so'm / book":"so'm / kitob","Books":"Kitoblar","A coursebook series for every CEFR level, written for Uzbek learners with explanations in English and Uzbek.":"Har bir CEFR darajasi uchun darsliklar seriyasi: o'zbek o'quvchilari uchun, ingliz va o'zbek tilidagi tushuntirishlar bilan.","First book":"Birinchi kitob","A1 Beginner":"A1 Boshlang'ich","40 units with English and Uzbek explanations":"Ingliz va o'zbek tilida tushuntirishlar bilan 40 ta unit","Grammar, vocabulary, reading, listening, writing and speaking":"Grammatika, lug'at, reading, listening, writing va speaking","Exercises with answer keys":"Mashqlar va javoblar kaliti","Audio pack in MP3 with natural voices":"Tabiiy ovozli MP3 audio to'plami","Print-ready PDF":"Chop etishga tayyor PDF","Ask about this book":"Kitob haqida so'rash","In preparation":"Tayyorlanmoqda","A2 to C1":"A2 dan C1 gacha","The same method at every level":"Har bir darajada bir xil metod","A2, B1, B1+, B2 and C1 coursebooks":"A2, B1, B1+, B2 va C1 darsliklari","Bilingual explanations and answer keys":"Ikki tilli tushuntirishlar va javoblar kaliti","Printable PDFs and audio":"Chop etiladigan PDF va audio","Join the book waiting list":"Kitoblar kutish ro'yxatiga yozilish","Free sample lesson (PDF)":"Bepul namuna dars (PDF)","Want a free lesson first? Download a sample from the teacher.":"Avval bepul darsni sinab ko'rmoqchimisiz? O'qituvchidan namuna dars yuklab oling.","Level check":"Daraja testi","Courses":"Kurslar","Pricing":"Narxlar","Materials":"Materiallar","Platform":"Platforma","Contact":"Aloqa",
+"English that moves up one level at a time.":"Ingliz tili: har safar bir pog'ona yuqoriga.",
+"LearnWithX Academy teaches English from A1 to C1 with clear lessons, bilingual support in English and Uzbek, and exam preparation for CEFR Multilevel.":"LearnWithX Academy ingliz tilini A1 dan C1 gacha tushunarli darslar, o'zbek va ingliz tilidagi tushuntirishlar hamda CEFR Multilevel imtihoniga tayyorgarlik bilan o'rgatadi.",
+"Take the level check":"Daraja testini topshirish","Message the teacher":"O'qituvchiga yozish",
+"Tap a step to see what you can do at that level.":"Pog'onani bosing va shu darajada nimalar qila olishingizni ko'ring.",
+"Six levels, one clear path":"Oltita daraja, bitta aniq yo'l",
+"Pick the level that sounds like you today. You can always move up.":"Bugun o'zingizga mos darajani tanlang. Keyin yuqoriga ko'tarilasiz.",
+"Find your level":"Darajangizni aniqlang",
+"Placement test: grammar and vocabulary questions from A1 to C1. It stops when the questions become too hard for you. It takes 5 to 10 minutes. Please do not use a dictionary.":"Daraja aniqlash testi: A1 dan C1 gacha grammatika va lug'at savollari. Savollar siz uchun qiyin bo'lib qolganda test to'xtaydi. 5-10 daqiqa oladi. Iltimos, lug'at ishlatmang.",
+"Choose your course":"Kursingizni tanlang",
+"Three paths, each built around the exam or goal you have.":"Uchta yo'nalish, har biri sizning imtihoningiz yoki maqsadingizga mos.",
+"For daily life, work and travel.":"Kundalik hayot, ish va sayohat uchun.",
+"Levels A1 to B2":"A1 dan B2 gacha darajalar",
+"Speaking, grammar and vocabulary":"Gapirish, grammatika va lug'at",
+"Bilingual support in English and Uzbek":"Ingliz va o'zbek tilida tushuntirish",
+"For the national certificate exam.":"Milliy sertifikat imtihoni uchun.",
+"Levels B1 to C1":"B1 dan C1 gacha darajalar",
+"Reading, Listening, Speaking and Writing":"Reading, Listening, Speaking va Writing",
+"Exam strategies and mock tests":"Imtihon strategiyalari va sinov testlari",
+"For study and work abroad.":"Chet elda o'qish va ishlash uchun.",
+"Level B2 and above":"B2 va undan yuqori daraja",
+"Academic and General Training":"Academic va General Training",
+"Writing feedback and mock exams":"Writing bo'yicha fikr-mulohaza va sinov imtihonlari",
+"Live lessons":"Jonli darslar",
+"Study in a live group with the teacher. Prices are per month. Message the teacher to confirm your group and schedule.":"O'qituvchi bilan jonli guruhda o'qing. Narxlar oylik. Guruh va jadvalni tasdiqlash uchun o'qituvchiga yozing.",
+"Group lessons":"Guruh darslari","so'm / month":"so'm / oy",
+"Lessons for your level":"Darajangizga mos darslar",
+"Coursebook and grammar slides":"Darslik va grammatika slaydlari",
+"Homework and Telegram support":"Uyga vazifa va Telegram orqali yordam",
+"Join this plan":"Tarifga yozilish","Most popular":"Eng ommabop",
+"Exam preparation group":"Imtihonga tayyorlov guruhi",
+"All four skills practised":"To'rt ko'nikmaning hammasi mashq qilinadi",
+"Mock tests with checked answers":"Javoblari tekshirilgan sinov testlari",
+"Reading, Listening and Speaking guides":"Reading, Listening va Speaking qo'llanmalari",
+"Speaking practice":"Speaking mashqlari",
+"Detailed Writing feedback":"Writing bo'yicha batafsil fikr",
+"Full mock exams":"To'liq sinov imtihonlari",
+"Individual":"Yakka tartibda","One-to-one lessons":"Yakkama-yakka darslar",
+"Your own schedule":"O'zingizga qulay jadval","Personal study plan":"Shaxsiy o'quv reja",
+"For General English, CEFR or IELTS":"General English, CEFR yoki IELTS uchun",
+"Online platform":"Onlayn platforma",
+"Learn at your own pace with recorded lessons, tests and materials. Coming soon: join the waiting list to get access first.":"Yozib olingan darslar, testlar va materiallar bilan o'z tezligingizda o'qing. Tez kunda: kutish ro'yxatiga yoziling va birinchi bo'lib kiring.",
+"Coming soon":"Tez kunda",
+"Lessons from A1 to B2":"A1 dan B2 gacha darslar",
+"Practice tests and worksheets":"Mashq testlari va ish varaqlari",
+"Study at any time":"Istalgan vaqtda o'qing",
+"Join waiting list":"Kutish ro'yxatiga yozilish",
+"Reading and Listening strategies":"Reading va Listening strategiyalari",
+"Speaking and Writing guides":"Speaking va Writing qo'llanmalari",
+"All four IELTS skills":"IELTSning to'rt ko'nikmasi",
+"Full practice exams":"To'liq mashq imtihonlari",
+"Writing task models":"Writing topshiriqlari namunalari",
+"Not sure which plan fits you? Take the level check above or message the teacher.":"Qaysi tarif mosligiga ishonchingiz komil emasmi? Yuqoridagi daraja testini topshiring yoki o'qituvchiga yozing.",
+"What you learn with":"Nimalar bilan o'qiysiz",
+"Every material is made by the teacher and built for the level you study at.":"Har bir material o'qituvchi tomonidan tayyorlangan va o'qiyotgan darajangizga mos.",
+"A1 coursebook":"A1 darslik",
+"The 40 Unit Ultimate Expanded Edition: 40 units in English and Uzbek, with an audio pack.":"40 Unit Ultimate Expanded Edition: ingliz va o'zbek tilida 40 ta unit, audio to'plami bilan.",
+"Grammar presentations":"Grammatika taqdimotlari",
+"Slides based on English Grammar in Use, one topic at a time, with examples and practice.":"English Grammar in Use asosidagi slaydlar: har safar bitta mavzu, misollar va mashqlar bilan.",
+"CEFR exam preparation":"CEFR imtihoniga tayyorgarlik",
+"Reading and Listening strategies, listening maps, and a Speaking guide for the blog post task.":"Reading va Listening strategiyalari, listening xaritalari va blog post topshirig'i uchun Speaking qo'llanmasi.",
+"Tests and worksheets":"Testlar va ish varaqlari",
+"Grammar, vocabulary, reading and listening practice with checked answers.":"Grammatika, lug'at, reading va listening mashqlari, javoblari tekshirilgan.",
+"Questions":"Savollar",
+"How do I choose my level?":"Darajamni qanday tanlayman?",
+"Take the level check on this page. The teacher will confirm your level before you start.":"Shu sahifadagi daraja testini topshiring. Boshlashdan oldin o'qituvchi darajangizni tasdiqlaydi.",
+"How do I join a course?":"Kursga qanday yozilaman?",
+"Press \"Join this plan\" or message @khlx0 on Telegram. The teacher will tell you the group, schedule and payment details.":"\"Tarifga yozilish\" tugmasini bosing yoki Telegramda @khlx0 ga yozing. O'qituvchi guruh, jadval va to'lov tafsilotlarini aytadi.",
+"Can I get explanations in Uzbek?":"Tushuntirishlar o'zbek tilida bo'ladimi?",
+"Yes. Lessons and materials support both English and Uzbek, especially at lower levels.":"Ha. Darslar va materiallar ingliz va o'zbek tilini qo'llab-quvvatlaydi, ayniqsa quyi darajalarda.",
+"Do I get study materials?":"O'quv materiallari beriladimi?",
+"Yes. Students get the coursebook, grammar slides, tests and exam guides that match their level.":"Ha. O'quvchilar darajasiga mos darslik, grammatika slaydlari, testlar va imtihon qo'llanmalarini oladi.",
+"Student platform":"O'quvchi platformasi",
+"Accounts, dashboards and progress tracking are being built next. You will be able to:":"Akkauntlar, shaxsiy kabinet va progressni kuzatish keyingi bosqichda qo'shiladi. Siz quyidagilarni qila olasiz:",
+"Register and keep a personal profile":"Ro'yxatdan o'tish va shaxsiy profil yuritish",
+"See your CEFR level and progress":"CEFR darajangiz va progressingizni ko'rish",
+"Track completed lessons and streaks":"Tugatilgan darslar va ketma-ket kunlarni kuzatish",
+"Earn badges and see upcoming lessons":"Nishonlar yig'ish va keyingi darslarni ko'rish",
+"Take interactive tests":"Interaktiv testlar topshirish",
+"Get homework from your teacher":"O'qituvchidan uyga vazifa olish",
+"Start learning":"O'qishni boshlang",
+"Message the teacher to find your level and get your first materials.":"Darajangizni aniqlash va birinchi materiallarni olish uchun o'qituvchiga yozing.",
+"© LearnWithX Academy. Taught by Xurshid Latipov, Qarshi.":"© LearnWithX Academy. O'qituvchi: Xurshid Latipov, Qarshi."};
+var DU={"A1":["Boshlang'ich","O'zingizni tanishtiring va oddiy savollar bering.",["Kundalik so'z va oddiy iboralardan foydalanish","Oila, uy va kun tartibi haqida gapirish","Sekin va aniq nutqni tushunish"]],
+"A2":["Elementar","Oddiy kundalik vaziyatlarda o'zingizni eplash.",["Atrofingiz va o'tgan voqealarni tasvirlash","Xarid qilish, ovqat buyurtma qilish, yo'l so'rash","Qisqa va oddiy xabarlar yozish"]],
+"B1":["O'rta","Sayohat yoki ishdagi ko'pchilik vaziyatlarni hal qilish.",["Reja, orzu va fikrlarni tushuntirish","Aniq nutqning asosiy fikrini tushunish","Tanish mavzularda bog'liq matn yozish"]],
+"B1+":["O'rta-yuqori","Ishonchli, mustaqil foydalanishga o'tish bosqichi.",["Kam to'xtab uzoqroq gapirish","Maqolalarni o'qib, asosiy fikrni tushunish","Email va qisqa insholarni tuzilma bilan yozish"]],
+"B2":["Yuqori","Ona tilida so'zlashuvchilar bilan erkin muloqot qilish.",["Murakkab matn va ma'ruzalarni tushunish","O'z fikrini sabablar bilan asoslash","Aniq va batafsil matnlar yozish"]],
+"C1":["Mukammal","Ingliz tilidan o'qish va ishda erkin foydalanish.",["Uzun va murakkab matnlarni tushunish","Fikrni ravon va aniq ifodalash","Yaxshi tuzilgan batafsil matnlar yozish"]]};
+function uz(){return window.LANG==="uz"}
+var nodes=[];
+(function(){var w=document.createTreeWalker(document.querySelector(".wrap"),NodeFilter.SHOW_TEXT),n;
+while(n=w.nextNode()){var k=n.nodeValue.trim();if(Object.prototype.hasOwnProperty.call(T,k)&&!n.parentNode.closest("#quiz")){nodes.push([n,n.nodeValue,k])}}})();
+function setLang(l){
+ window.LANG=l;
+ nodes.forEach(function(x){x[0].nodeValue=l==="uz"?x[1].replace(x[2],T[x[2]]):x[1]});
+ document.documentElement.lang=l;
+ document.getElementById("lang").textContent=l==="uz"?"English":"O'zbekcha";
+ tabs.querySelectorAll("button").forEach(function(b){b.textContent=b.dataset.l+" "+(l==="uz"?DU:D)[b.dataset.l][0]});
+ show(cur);ask();
+ try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.getElementById("lang").onclick=function(){setLang(uz()?"en":"uz")};
+var sv;try{sv=localStorage.getItem("lang")}catch(e){}
+setLang(sv||((navigator.language||"").slice(0,2)==="uz"?"uz":"en"));
+</script>
+</body>
+</html>
